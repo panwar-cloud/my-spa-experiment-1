@@ -1,0 +1,110 @@
+/* =====================
+   CYBERPUNK NEON THEME
+   ===================== */
+
+:root {
+  --bg-color: #0b0c10;        /* Obsidian Black */
+  --card-bg: #1f2833;        /* Deep Slate */
+  --primary-accent: #66fcf1; /* Electric Blue */
+  --text-main: #c5c6c7;      /* Arctic Silver */
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #0b0c10, #1f2833);
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 1px solid var(--primary-accent);
+}
+
+header h1 {
+  color: var(--primary-accent);
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  opacity: 0.85;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+  background: #05070a;
+}
+
+nav a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--primary-accent);
+}
+
+/* Main card (CENTERED) */
+main {
+  max-width: 850px;
+  margin: 2.5rem auto;
+  padding: 2rem;
+  background: var(--card-bg);
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(102, 252, 241, 0.15);
+}
+
+/* Buttons */
+button {
+  background: transparent;
+  color: var(--primary-accent);
+  border: 1px solid var(--primary-accent);
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: var(--primary-accent);
+  color: #0b0c10;
+}
+
+/* Lists */
+ul {
+  margin-top: 1rem;
+  text-align: left;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid var(--primary-accent);
+  margin-top: 3rem;
+  background: #05070a;
+  color: var(--text-main);
+}
